@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Faeze Momeni Rad
+# Hi, I'm Faeze Rad
 
 **Ph.D. Candidate in Transportation Engineering**
 
